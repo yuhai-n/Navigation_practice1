@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.o
+*.out
+main
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
